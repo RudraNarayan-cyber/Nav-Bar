@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar with Internal Links</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        nav {
+            background-color: #333;
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 20px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        section {
+            height: 100vh;
+            padding: 80px 20px 20px;
+        }
+
+        #home {
+            background-color: #f4f4f4;
+        }
+
+        #about {
+            background-color: #d9edf7;
+        }
+
+        #services {
+            background-color: #dff0d8;
+        }
+
+        #contact {
+            background-color: #f2dede;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home">
+        <h1>Home Section</h1>
+        <p>Welcome to the home page.</p>
+    </section>
+
+    <section id="about">
+        <h1>About Section</h1>
+        <p>Information about us.</p>
+    </section>
+
+    <section id="services">
+        <h1>Services Section</h1>
+        <p>Details about our services.</p>
+    </section>
+
+    <section id="contact">
+        <h1>Contact Section</h1>
+        <p>Get in touch with us.</p>
+    </section>
+
+</body>
+</html>
